@@ -37,6 +37,12 @@ Use `**` subheadings. Use these, in order, and drop the ones that do not apply:
 - `** Source`: a link to the upstream tracker, doc, or issue that documents
   the problem.
 
+### Chronology
+
+Sections in `issues.org.gpg` are chronological. Do not edit an old section to
+match the current state. A stale snippet in an old section is history, not an
+error.
+
 ### External issue links
 
 When an issue has an upstream tracker entry (GitHub, GitLab), store the URL as
